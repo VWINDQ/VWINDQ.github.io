@@ -25,6 +25,9 @@ jobs:
         uses: actions/checkout@v4
       - name: Configure Pages
         uses: actions/configure-pages@v5
+      - name: Version local styles, scripts and icons for this release
+        run: |
+          sed -i -E "s#(css/style[.]css|js/main[.]js|assets/favicon[.]svg)\"#\\1?v=${GITHUB_SHA}\"#g" index.html
       - name: Upload static files
         uses: actions/upload-pages-artifact@v4
         with:
