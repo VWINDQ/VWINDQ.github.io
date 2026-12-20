@@ -3,66 +3,256 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f2f0e8">
-  <meta name="description" content="The digital dossier of Phattaraphon (Poom), an Applied Computer Science student at KMUTT exploring development, security, and creative technology.">
+  <meta name="theme-color" content="#f6f7fb">
+  <meta name="description" content="Web, backend, and systems projects by Phattaraphon Suttiphan (Poom), an Applied Computer Science student at KMUTT.">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="POOM / Digital Dossier">
-  <meta property="og:description" content="Selected work, experiments, and notes from Phattaraphon, an Applied Computer Science student at KMUTT.">
+  <meta property="og:title" content="Phattaraphon Suttiphan | Developer Portfolio">
+  <meta property="og:description" content="Explore Backhaul Connect, RoomMatch, and more web and systems projects by Poom.">
   <meta property="og:url" content="https://vwindq.github.io/">
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="POOM / Digital Dossier">
+  <meta property="og:image" content="https://vwindq.github.io/assets/work/backhaul-home.webp">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://vwindq.github.io/">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
   <script src="js/main.js" defer></script>
-  <title>POOM / Digital Dossier</title>
+  <title>Phattaraphon Suttiphan | Developer Portfolio</title>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <div class="custom-cursor" aria-hidden="true"><span></span></div>
-  <div class="scroll-meter" aria-hidden="true"><span></span></div>
-  <header class="site-header">
-    <a class="brand" href="#entry" aria-label="Poom, back to entry"><span class="brand-symbol">P/</span><span>POOM <i>/</i> 2026</span></a>
-    <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false">Index <span aria-hidden="true">+</span></button>
-    <nav class="site-nav" id="site-nav" aria-label="Main navigation">
-      <a href="#entry"><b>00</b> Entry</a><a href="#work"><b>01</b> Work</a><a href="#profile"><b>02</b> Profile</a><a href="#lab"><b>03</b> Lab</a><a href="#journey"><b>04</b> Journey</a><a href="#contact"><b>05</b> Contact</a>
-    </nav>
-    <div class="header-actions"><button class="palette-trigger" type="button" aria-label="Open command palette" title="Command palette (Ctrl or Command K)">⌘ K</button><button class="theme-toggle" type="button" aria-label="Enter Night Lab Mode"><span aria-hidden="true">◐</span><span class="theme-name">Night lab</span></button></div>
+  <header class="site-header" id="entry">
+    <div class="shell header-inner">
+      <a class="identity" href="#entry"><span class="brand-mark" aria-hidden="true">p.</span><span>Poom<span class="identity-domain"> / portfolio</span></span></a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#work">Work</a>
+        <a href="#profile">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="header-tools">
+        <button class="icon-button theme-toggle" type="button" hidden aria-label="Switch to dark theme">
+          <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 14.3A8.5 8.5 0 0 1 9.7 3.2 9 9 0 1 0 20.8 14.3Z"/></svg>
+          <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></svg>
+        </button>
+        <a class="header-github" href="https://github.com/VWINDQ">GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
   </header>
-
   <main id="main">
-    <section class="entry chapter" id="entry" aria-labelledby="entry-title">
-      <div class="entry-scanner" aria-hidden="true"></div>
-      <div class="entry-top"><span>[ IDENTITY_FILE / 000 ]</span><span>Applied Computer Science / KMUTT</span><span id="bangkok-time">Thailand / local time</span></div>
-      <div class="entry-stage"><div class="entry-identity"><p class="entry-kicker">A personal digital dossier</p><h1 id="entry-title">POOM<span>*</span></h1><div class="entry-baseline"><strong>Phattaraphon</strong><span>* developer in progress,<br> curiosity fully operational</span></div></div><aside class="entry-data" aria-label="Profile at a glance"><div><span>01 / Field</span><strong>Development<br>Security<br>Creative technology</strong></div><div><span>02 / Location</span><strong>Thailand</strong></div><div><span>03 / Method</span><strong>Build. Inspect. Understand.</strong></div><div><span>Pointer position</span><strong id="coordinates">X 000 / Y 000</strong></div></aside></div>
-      <div class="entry-bottom"><p>I follow interesting questions through code, interfaces, and the systems behind them.</p><a href="#work">Open the work index ↓</a><span class="scan-note">Move pointer to scan</span></div>
+    <section class="shell hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="hero-name"><span></span> Phattaraphon Suttiphan</p>
+        <h1 id="hero-title">Hi, I’m Poom.<br>I build for real<br class="wide-break"> workflows.</h1>
+        <p class="hero-description">I’m an Applied Computer Science student at KMUTT, building web apps, backends, and systems that make everyday tasks easier.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#work">Explore my work <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <div class="hero-art">
+          <div class="hero-orbit" aria-hidden="true"></div>
+          <a class="hero-screen" href="#backhaul-connect" aria-label="View the Backhaul Connect project">
+            <span class="browser-bar"><span aria-hidden="true">● ● ●</span><span>Backhaul Connect</span><span aria-hidden="true">↗</span></span>
+            <img src="assets/work/backhaul-home.webp" width="1380" height="734" alt="Backhaul Connect’s Thai-language landing page for shippers and carriers" fetchpriority="high">
+          </a>
+          <a class="hero-phone" href="#roommatch" aria-label="View the RoomMatch project">
+            <img src="assets/work/roommatch-mobile.webp" width="390" height="844" alt="RoomMatch’s mobile room listing with a photo, rent, and room details">
+          </a>
+        </div>
+        <figcaption><span>Backhaul Connect &amp; RoomMatch</span><span>Project screenshots</span></figcaption>
+      </figure>
     </section>
 
-    <section class="work chapter" id="work" aria-labelledby="work-title"><div class="chapter-head"><span class="file-tag">[ FILE_01 / WORK ]</span><span>01—06 / selected files</span></div><div class="work-intro"><div><p class="carryover">POOM /</p><h2 id="work-title">Selected<br>work<span class="accent-stop">.</span></h2></div><p>Six different questions, six ways of working through them. Select a file to open its notes.</p></div><div class="project-index" id="project-index">
-      <article class="project" id="roommatch" data-project="room"><button type="button" class="project-toggle" aria-expanded="false" aria-controls="case-room"><span class="project-number">01</span><span class="project-title">RoomMatch</span><span class="project-category">Matching platform</span><span class="project-open" aria-hidden="true">+</span></button><div class="case" id="case-room" hidden></div></article>
-      <article class="project" id="digital-detective" data-project="detective"><button type="button" class="project-toggle" aria-expanded="false" aria-controls="case-detective"><span class="project-number">02</span><span class="project-title">Digital Detective</span><span class="project-category">OSINT investigation</span><span class="project-open" aria-hidden="true">+</span></button><div class="case" id="case-detective" hidden></div></article>
-      <article class="project" id="cinema" data-project="cinema"><button type="button" class="project-toggle" aria-expanded="false" aria-controls="case-cinema"><span class="project-number">03</span><span class="project-title">Cinema System</span><span class="project-category">C / message queues</span><span class="project-open" aria-hidden="true">+</span></button><div class="case" id="case-cinema" hidden></div></article>
-      <article class="project" id="graph-lab" data-project="graph"><button type="button" class="project-toggle" aria-expanded="false" aria-controls="case-graph"><span class="project-number">04</span><span class="project-title">Graph Lab</span><span class="project-category">Algorithm visualizer</span><span class="project-open" aria-hidden="true">+</span></button><div class="case" id="case-graph" hidden></div></article>
-      <article class="project" id="ctf-archive" data-project="ctf"><button type="button" class="project-toggle" aria-expanded="false" aria-controls="case-ctf"><span class="project-number">05</span><span class="project-title">CTF Archive</span><span class="project-category">Security notes</span><span class="project-open" aria-hidden="true">+</span></button><div class="case" id="case-ctf" hidden></div></article>
-      <article class="project" id="database-lab" data-project="database"><button type="button" class="project-toggle" aria-expanded="false" aria-controls="case-database"><span class="project-number">06</span><span class="project-title">Database Visual Lab</span><span class="project-category">Learning platform</span><span class="project-open" aria-hidden="true">+</span></button><div class="case" id="case-database" hidden></div></article>
-    </div><div class="work-outro"><span>[ END OF WORK INDEX ]</span><a href="#profile">Continue to profile ↓</a></div></section>
+    <section class="shell work-section" id="work" aria-labelledby="work-title">
+      <div class="section-heading">
+        <h2 id="work-title">Selected work</h2>
+        <p>Web apps, backend systems, and coursework I’ve built and tested.</p>
+      </div>
+      <div class="project-grid">
+        <article class="project-card" id="backhaul-connect">
+          <div class="project-media media-backhaul">
+            <a class="project-shot" href="assets/work/backhaul-home.webp" data-preview aria-label="Enlarge the Backhaul Connect home page screenshot">
+              <img src="assets/work/backhaul-home.webp" width="1380" height="734" alt="Backhaul Connect home page with entry points for shippers and carriers" loading="lazy">
+              <span class="image-expand" aria-hidden="true">⤢</span>
+            </a>
+          </div>
+          <div class="project-copy">
+            <p class="project-type"><span>Logistics platform</span><span>MVP demo · Dec 2026</span></p>
+            <h3>Backhaul Connect</h3>
+            <p>Matches shipment requests with return trips that have spare truck capacity. Shippers can compare ranked matches, book a trip, and track the delivery.</p>
+            <ul class="tags" aria-label="Technologies"><li>Java</li><li>Spring Boot</li><li>MySQL</li><li>React</li></ul>
+            <details class="project-details">
+              <summary>Project details</summary>
+              <p>I restored the admin API response for suspension requests involving open trips or bookings. I also verified with MySQL that canceling a booking frees capacity for a new one.</p>
+              <p>The team demonstrated matching, quotes, booking, and tracking locally with synthetic shipment data.</p>
+              <a class="text-link" href="assets/work/backhaul-matching.webp" data-preview data-caption="Backhaul Connect’s ranked matching results with synthetic demo data.">View matching results <span aria-hidden="true">⤢</span></a>
+              <a class="text-link" href="https://github.com/VWINDQ/Backhaul-Connect/pull/5">View my API change <span aria-hidden="true">↗</span></a>
+            </details>
+            <a class="source-link" href="https://github.com/VWINDQ/Backhaul-Connect">Source on GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
 
-    <section class="profile chapter" id="profile" aria-labelledby="profile-title"><div class="chapter-head"><span class="file-tag">[ FILE_02 / PROFILE ]</span><span>Phattaraphon / Poom</span></div><div class="profile-layout"><div><p class="profile-label">Document subject</p><h2 id="profile-title">I make sense<br>of systems<br>by <span>making.</span></h2></div><div class="profile-body"><p>I’m an Applied Computer Science student at King Mongkut’s University of Technology Thonburi. I like the moment a complicated idea becomes clear enough to build, explain, or test.</p><p>My interests move across full-stack development, backend engineering, cybersecurity, OSINT, and creative code. Each project is a way to ask a better question.</p><dl class="profile-data"><div><dt>Current field</dt><dd>Applied Computer Science</dd></div><div><dt>University</dt><dd>KMUTT</dd></div><div><dt>Focus</dt><dd>Development / security / systems</dd></div><div><dt>Status</dt><dd>Student / builder</dd></div></dl></div></div></section>
+        <article class="project-card" id="roommatch">
+          <div class="project-media media-roommatch">
+            <a class="project-shot" href="assets/work/roommatch-browse.webp" data-preview aria-label="Enlarge the RoomMatch browsing screenshot">
+              <img src="assets/work/roommatch-browse.webp" width="1280" height="751" alt="RoomMatch browsing screen showing sample rental listings, prices, and filters" loading="lazy">
+              <span class="image-expand" aria-hidden="true">⤢</span>
+            </a>
+          </div>
+          <div class="project-copy">
+            <p class="project-type"><span>Full-stack web app</span><span>Course project · Nov 2026</span></p>
+            <h3>RoomMatch</h3>
+            <p>Helps students find a room first or meet a roommate first. Users can browse listings, enter lifestyle preferences, and request to join a room.</p>
+            <ul class="tags" aria-label="Technologies"><li>React</li><li>TypeScript</li><li>Node.js</li><li>PostgreSQL</li></ul>
+            <details class="project-details">
+              <summary>Project details</summary>
+              <p>I unified search across roommate discovery and pending invitations so changing keyword order gives consistent results. I added tests for mixed Thai and English queries, extra whitespace, and missing profile fields.</p>
+              <a class="text-link" href="assets/work/roommatch-mobile.webp" data-preview data-caption="The RoomMatch room detail page on a phone.">View the mobile screen <span aria-hidden="true">⤢</span></a>
+              <a class="text-link" href="https://github.com/VWINDQ/RoomMatch/pull/62">View my search changes <span aria-hidden="true">↗</span></a>
+            </details>
+            <a class="source-link" href="https://github.com/VWINDQ/RoomMatch">Source on GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
 
-    <section class="lab chapter" id="lab" aria-labelledby="lab-title"><div class="chapter-head"><span class="file-tag">[ FILE_03 / LAB ]</span><span>Experiments / notes / small builds</span></div><div class="lab-heading"><h2 id="lab-title">Inside the lab<span class="accent-stop">.</span></h2><p>Not every useful experiment needs to become a full case study.</p></div><div class="lab-grid"><article class="lab-item lab-feature"><span>[ EXP_01 ] / logic</span><h3>MedLogic</h3><p>A course project exploring basic disease assessment from symptoms with Python and Kanren.</p><a href="https://github.com/VWINDQ/CSS131-Medlogic" target="_blank" rel="noopener noreferrer">Inspect repository ↗</a><div class="lab-mark" aria-hidden="true">{ }</div></article><article class="lab-item"><span>[ EXP_02 ] / robotics</span><h3>YOLOv9 @Home</h3><p>Team robotics work for RoboCup Malaysia Open 2024 @Home Education, using TurtleBot2, ROS, Kinect, and YDLidar.</p><a href="https://github.com/VWINDQ/YOLOv9-home" target="_blank" rel="noopener noreferrer">Inspect repository ↗</a></article><article class="lab-item lab-current"><span>[ CURRENTLY ] / open notebook</span><h3>Questions in progress</h3><dl><div><dt>Learning</dt><dd>Backend architecture / security engineering</dd></div><div><dt>Building</dt><dd><span class="todo">TODO — add current build</span></dd></div><div><dt>Curious about</dt><dd>What makes complex systems understandable</dd></div></dl></article></div></section>
+        <article class="project-card" id="cinema">
+          <div class="project-media media-cinema">
+            <figure class="terminal" aria-label="Output from the five-client Cinema Reservation demo">
+              <figcaption><span aria-hidden="true">● ● ●</span> Docker experiment output</figcaption>
+              <pre><code><span class="terminal-command">$ ./server sync 3</span>
 
-    <section class="toolbox chapter" id="toolbox" aria-labelledby="toolbox-title"><div class="chapter-head"><span class="file-tag">[ INDEX / TOOLBOX ]</span><span>Tools in context, no percentages</span></div><div class="toolbox-layout"><h2 id="toolbox-title">The working<br>set<span class="accent-stop">.</span></h2><div class="toolbox-rows"><div><h3>Languages</h3><p>Python / C / C++ / JavaScript / SQL</p></div><div><h3>Web & backend</h3><p>HTML / CSS / responsive design / Flask / REST APIs</p></div><div><h3>Systems</h3><p>Linux / Docker / Git / GitHub / ROS</p></div><div><h3>Security</h3><p>OSINT / CTF / Wireshark / Burp Suite / Ghidra</p></div></div></div></section>
+Demo 1: five concurrent clients
+<span class="terminal-pass">[PASS]</span> Client 1 reserved seat 3
+<span class="terminal-pass">[PASS]</span> Client 2 reserved seat 7
+<span class="terminal-pass">[PASS]</span> Client 3 reserved seat 12
+<span class="terminal-pass">[PASS]</span> Client 4 got STATUS 10
+<span class="terminal-pass">[PASS]</span> Client 5 got LIST</code></pre>
+            </figure>
+          </div>
+          <div class="project-copy">
+            <p class="project-type"><span>Concurrent systems</span><span>Course project · Sep 2026</span></p>
+            <h3>Cinema Reservation System</h3>
+            <p>A seat reservation system in C that uses POSIX message queues and worker threads to process requests from multiple clients.</p>
+            <ul class="tags" aria-label="Technologies"><li>C</li><li>POSIX IPC</li><li>pthreads</li><li>Docker</li></ul>
+            <details class="project-details">
+              <summary>Project details</summary>
+              <p>I built the terminal client and shared message definitions in a five-person team. I wrote a mock-server smoke test to verify requests and responses before integrating with the team’s server.</p>
+              <a class="text-link" href="https://github.com/VWINDQ/OSProject/commit/14ba8f7">View my client and test setup <span aria-hidden="true">↗</span></a>
+            </details>
+            <a class="source-link" href="https://github.com/VWINDQ/OSProject">Source on GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
 
-    <section class="journey chapter" id="journey" aria-labelledby="journey-title"><div class="chapter-head"><span class="file-tag">[ FILE_04 / JOURNEY ]</span><span>Timeline / in progress</span></div><h2 id="journey-title">Still becoming<span class="accent-stop">.</span></h2><ol class="journey-track"><li><span class="journey-point">01</span><h3>Study the fundamentals</h3><p>Applied Computer Science at KMUTT.</p></li><li><span class="journey-point">02</span><h3>Build to learn</h3><p>Projects in algorithms, logic programming, systems, and web development.</p></li><li><span class="journey-point">03</span><h3>Follow the edges</h3><p>Growing an interest in security, CTFs, and OSINT.</p></li></ol><p class="journey-footnote">Dates and event details will be added when verified.</p></section>
+        <article class="project-card" id="linear-algebra">
+          <div class="project-media media-algebra">
+            <a class="project-shot" href="assets/work/linear-algebra.webp" data-preview aria-label="Enlarge the linear algebra solver demo screenshot">
+              <img src="assets/work/linear-algebra.webp" width="1280" height="683" alt="A browser demo showing a three-equation matrix and the computed solution 2, 3, and −1" loading="lazy">
+              <span class="image-expand" aria-hidden="true">⤢</span>
+            </a>
+          </div>
+          <div class="project-copy">
+            <p class="project-type"><span>Numerical computing</span><span>Course project · 2026</span></p>
+            <h3>Linear Algebra Solver</h3>
+            <p>A C program for solving linear systems and computing matrix inverses. The screenshot shows a browser demo running the original C solver.</p>
+            <ul class="tags" aria-label="Technologies"><li>C</li><li>Gaussian elimination</li><li>LU factorization</li></ul>
+            <details class="project-details">
+              <summary>Project details</summary>
+              <p>The coursework covers Gaussian elimination, Gauss–Jordan elimination, LU factorization, and matrix inversion with an augmented matrix.</p>
+            </details>
+            <a class="source-link" href="https://github.com/VWINDQ/CSS114-Project">Source on GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
 
-    <section class="contact chapter" id="contact" aria-labelledby="contact-title"><div class="chapter-head"><span class="file-tag">[ FILE_05 / CONTACT ]</span><span>End of dossier / start of a conversation</span></div><div class="contact-layout"><div><h2 id="contact-title">Got an<br>interesting<br>question<span class="accent-stop">?</span></h2><p>Projects, experiments, collaboration, ideas. I’d like to hear about it.</p></div><div class="contact-side"><a class="email-link" href="mailto:poomsuttiphan@gmail.com">poomsuttiphan@gmail.com <span>↗</span></a><button class="copy-email" type="button" data-email="poomsuttiphan@gmail.com">Copy email</button><div class="contact-links"><a href="https://github.com/VWINDQ" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/phattaraphon-suttiphan-a4a357406/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><span>Résumé / <span class="todo">TODO</span></span></div></div></div></section>
+    <section class="shell lab-section" id="lab" aria-labelledby="lab-title">
+      <div class="section-heading compact-heading">
+        <h2 id="lab-title">More projects</h2>
+        <p>Smaller builds in databases, algorithms, and robotics.</p>
+      </div>
+      <div class="lab-list">
+        <article id="database-lab" class="lab-item lab-with-preview">
+          <div><p class="project-type">Database education</p><h3>Database Visual Lab</h3><p>A Thai-language learning app with interactive ER and EER models, a relational algebra builder, and practice exercises.</p></div>
+          <a class="lab-preview" href="assets/work/database-lab.webp" data-preview aria-label="Enlarge the Database Visual Lab screenshot">
+            <img src="assets/work/database-lab.webp" width="1280" height="752" alt="DB Learn home page with Thai-language lessons, progress tracking, and a Visual Lab link" loading="lazy">
+            <span class="image-expand" aria-hidden="true">⤢</span>
+          </a>
+        </article>
+        <article id="graph-lab" class="lab-item">
+          <div><p class="project-type">Algorithm visualization</p><h3>Graph Algorithm Visualizer</h3><p>A Streamlit app that walks through breadth-first and depth-first search on sample graphs.</p></div>
+          <div class="lab-action"><a class="text-link" href="https://github.com/VWINDQ/CSS113-Project">Source on GitHub <span aria-hidden="true">↗</span></a></div>
+          <details class="graph-demo">
+            <summary>Try a graph traversal</summary>
+            <div class="graph-controls" role="group" aria-label="Choose a graph algorithm">
+              <button type="button" data-algorithm="bfs">BFS</button>
+              <button type="button" data-algorithm="dfs">DFS</button>
+              <button type="button" data-algorithm="dijkstra">Dijkstra</button>
+            </div>
+            <svg viewBox="0 25 700 345" role="img" aria-label="A sample graph with six labeled nodes and weighted edges">
+              <path class="graph-edges" d="M110 200 270 85M110 200 270 305M270 85 450 120M270 85 450 285M270 305 450 285M450 120 590 200M450 285 590 200"/>
+              <g class="graph-weights"><text x="190" y="133">2</text><text x="190" y="267">4</text><text x="360" y="92">3</text><text x="360" y="190">5</text><text x="360" y="308">1</text><text x="520" y="151">4</text><text x="520" y="254">2</text></g>
+              <g class="graph-nodes">
+                <g data-node="A"><circle cx="110" cy="200" r="25"/><text x="110" y="200">A</text></g>
+                <g data-node="B"><circle cx="270" cy="85" r="25"/><text x="270" y="85">B</text></g>
+                <g data-node="C"><circle cx="270" cy="305" r="25"/><text x="270" y="305">C</text></g>
+                <g data-node="D"><circle cx="450" cy="120" r="25"/><text x="450" y="120">D</text></g>
+                <g data-node="E"><circle cx="450" cy="285" r="25"/><text x="450" y="285">E</text></g>
+                <g data-node="F"><circle cx="590" cy="200" r="25"/><text x="590" y="200">F</text></g>
+              </g>
+            </svg>
+            <p class="graph-status" aria-live="polite">Choose an algorithm to start at node A.</p>
+          </details>
+        </article>
+        <article id="medlogic" class="lab-item">
+          <div><p class="project-type">Logic programming</p><h3>MedLogic</h3><p>A coursework experiment that uses Python and Kanren to model relationships between symptoms and conditions.</p></div>
+          <div class="lab-action"><a class="text-link" href="https://github.com/VWINDQ/CSS131-Medlogic">Source on GitHub <span aria-hidden="true">↗</span></a></div>
+        </article>
+        <article id="robotics" class="lab-item">
+          <div><p class="project-type">Team robotics · 2024</p><h3>YOLOv9 @Home</h3><p>A TurtleBot2 project for RoboCup Malaysia Open 2024 @Home Education, using ROS, Kinect, and YDLidar for perception and navigation.</p></div>
+          <div class="lab-action"><a class="text-link" href="https://github.com/VWINDQ/YOLOv9-home">Source on GitHub <span aria-hidden="true">↗</span></a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="shell about-section" id="profile" aria-labelledby="profile-title">
+      <div><p class="project-type">About me</p><h2 id="profile-title">From interfaces<br>to the systems<br>behind them.</h2></div>
+      <div class="about-copy">
+        <p>I’m Phattaraphon Suttiphan, an Applied Computer Science student at King Mongkut’s University of Technology Thonburi in Thailand.</p>
+        <p>I enjoy working across the stack, from making a room search easier to use to figuring out what happens when two processes try to reserve the same seat. I’m also interested in cybersecurity and robotics.</p>
+        <ul class="tags" aria-label="Areas of interest"><li>Full-stack development</li><li>Backend engineering</li><li>Computer systems</li></ul>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="shell contact-inner">
+        <div><h2 id="contact-title">Let’s get in touch.</h2><p>For internships, project collaborations, or questions about my work.</p></div>
+        <div class="contact-actions">
+          <a class="button contact-button" href="mailto:poomsuttiphan@gmail.com">Email me <span aria-hidden="true">↗</span></a>
+          <button class="copy-email" type="button" hidden>Copy email</button>
+          <span class="visually-hidden copy-status" role="status"></span>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <footer class="site-footer"><span>POOM / 2026</span><span>Designed and built with curiosity.</span><a href="#entry">Return to entry ↑</a></footer>
-  <div class="hover-preview" aria-hidden="true"></div>
-  <dialog class="command-dialog" id="command-dialog" aria-labelledby="command-title"><div class="command-head"><h2 id="command-title">Jump somewhere</h2><button class="command-close" type="button" aria-label="Close command palette">×</button></div><input class="command-search" type="search" placeholder="Type a command or destination…" aria-label="Search commands" autocomplete="off"><div class="command-list"><button type="button" data-command="work">Go to Work <span>↵</span></button><button type="button" data-command="profile">Go to Profile <span>↵</span></button><button type="button" data-command="lab">Go to Lab <span>↵</span></button><button type="button" data-command="github">Open GitHub <span>↗</span></button><button type="button" data-command="email">Copy Email <span>⌘ C</span></button><button type="button" data-command="theme">Toggle Theme <span>◐</span></button></div><div class="terminal-panel" hidden><div class="terminal-output" aria-live="polite">Type help to list commands.</div><label for="terminal-input">/terminal &gt;</label><input id="terminal-input" type="text" autocomplete="off" spellcheck="false"></div><div class="command-foot"><span>↑ ↓ to move / Enter to select</span><span>Esc to close</span></div></dialog>
+  <footer class="shell site-footer">
+    <span>© 2026 Phattaraphon Suttiphan</span>
+    <div><a href="https://github.com/VWINDQ">GitHub ↗</a><a href="https://www.linkedin.com/in/phattaraphon-suttiphan-a4a357406/">LinkedIn ↗</a><a href="#entry">Back to top ↑</a></div>
+  </footer>
+
+  <dialog class="image-dialog" aria-labelledby="image-caption">
+    <figure>
+      <button type="button" class="icon-button dialog-close" aria-label="Close screenshot" autofocus>×</button>
+      <img alt="">
+      <figcaption id="image-caption"></figcaption>
+    </figure>
+  </dialog>
+  <dialog class="command-dialog" aria-labelledby="command-title">
+    <div class="command-heading"><h2 id="command-title">Jump to a section</h2><button type="button" class="icon-button command-close" aria-label="Close navigation">×</button></div>
+    <input type="search" aria-label="Filter sections" placeholder="Search sections…" autofocus>
+    <nav aria-label="Quick navigation"><a href="#work">Selected work</a><a href="#lab">More projects</a><a href="#profile">About</a><a href="#contact">Contact</a><a href="https://github.com/VWINDQ">GitHub</a></nav>
+    <p class="command-empty" hidden>No sections match.</p>
+  </dialog>
 </body>
 </html>
